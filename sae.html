@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Springdale Academy Of Excellence</title>
+    <style>
+      @font-face {
+        font-family: "Poppins Regular";
+        font-style: normal;
+        font-weight: normal;
+        src: local("Poppins Regular"),
+        url("poppins-webfont/Poppins-Regular.woff") format("woff");
+      }
+
+      * {
+        padding: 0;
+        margin: 0;
+        font-family: Poppins Regular;
+      }
+
+      header nav {
+        padding: 33px;
+        background-color: rgb(58, 62, 61);
+        color: aliceblue;
+        display: flex;
+      }
+
+      header nav div button {
+        border: none;
+        padding: 10px;
+        width: 100px;
+        margin-top: 30px;
+        border-radius: 10px;
+      }
+
+      header nav div:last-child {
+        margin-left: auto;
+      }
+
+      header nav div:first-child h2 {
+        display: none;
+      }
+
+      header nav div:first-child {
+        margin-top: 10px;
+      }
+
+      .saep {
+        background-image: linear-gradient(
+          to left,
+          #87e3f5,
+          #11d1e6,
+          #303fe1,
+          #8300ee
+        );
+        padding: 30px;
+        text-align: center;
+        padding-top: 110px;
+        padding-bottom: 100px;
+      }
+
+      .saep br {
+        display: none;
+      }
+
+      .ocv {
+        padding: 20px;
+      }
+
+      .ocv h2 {
+        text-align: center;
+      }
+
+      .card {
+        border: 1px solid black;
+        width: 500px;
+        border-radius: 10px;
+        padding: 10px;
+      }
+
+      .card div img {
+        width: 200px;
+        margin-left: auto;
+        border-radius: 10px;
+      }
+
+      .card-container {
+        gap: 30px;
+        display: flex;
+        justify-content: center;
+        margin-top: 20px;
+      }
+
+      .info {
+        display: flex;
+      }
+
+      @media (max-width: 775px) {
+        header nav div:first-child h2 {
+          display: block;
+        }
+
+        header nav div:first-child h3 {
+          display: none;
+        }
+
+        .card-container {
+          flex-direction: column;
+          justify-content: center;
+        }
+      }
+
+      footer .container {
+        display: flex;
+        gap: 20px;
+      }
+
+      @media (max-width: 484px) {
+        .saep br {
+          display: block;
+        }
+
+        .saep h2 span {
+          display: none;
+        }
+
+        footer .container {
+          flex-direction: column-reverse;
+        }
+
+        .card-container .card div img {
+          display: none;
+        }
+      }
+
+      footer {
+        color: white;
+        text-align: center;
+        padding: 30px;
+        background-color: black;
+        justify-content: center;
+      }
+
+      footer div {
+        justify-content: center;
+        text-align: center;
+      }
+
+      a {
+        text-decoration: none;
+        color: white;
+      }
+    </style>
+  </head>
+  <header>
+    <nav>
+      <div>
+        <img src="" alt="" />
+        <h3>Springdale Academy Of Excellence</h3>
+        <h2>S. A. E</h2>
+      </div>
+      <div>
+        <a href="adminLogin.php"> <button id="staff">Staff</button></a>
+        <a href="sae-student.html"><button id="student">Student</button></a>
+      </div>
+    </nav>
+  </header>
+  <body>
+    <div class="saep">
+      <h2>Welcome To Springdale <span>Academy</span></h2>
+      <p>
+        We mold minds and dreams <br />
+        for the future of Nigeria
+      </p>
+      <p>For our sake and for the sake of our children</p>
+      <p>Build your childs future with Springdale</p>
+    </div>
+    <div class="ocv">
+      <h2>Our Staff</h2>
+      <div class="card-container">
+        <div class="card">
+          <div style="display: flex">
+            <h2>
+              Chioma Grace <br />
+              <span>23 years Old </span><br />
+              Benue State
+            </h2>
+            <br />
+            <img
+              src="colorful-abstract-digital-art-uhdpaper.com-8K-4.304.jpg"
+              alt=""
+            />
+          </div>
+          <div>
+            Chioma is a very effective french and english teacher who uses real
+            life scenarios to explain the ins and outs of the subject.
+          </div>
+        </div>
+        <div class="card">
+          <div style="display: flex">
+            <h2>
+              Veronica Chidinma<br />
+              <span>26 years Old </span><br />
+              Nassarawa State
+            </h2>
+            <br />
+            <img
+              src="colorful-abstract-digital-art-uhdpaper.com-8K-4.304.jpg"
+              alt=""
+            />
+          </div>
+          <div>
+            Veronica is a very effective French and english teacher who uses
+            real life scenarios to explain the ins and outs of the subject.
+          </div>
+        </div>
+      </div>
+      <div class="card-container">
+        <div class="card">
+          <div style="display: flex">
+            <h2>
+              Victor Adesanya <br />
+              <span>45 years Old </span><br />
+              Edo State
+            </h2>
+            <br />
+            <img
+              src="colorful-abstract-digital-art-uhdpaper.com-8K-4.304.jpg"
+              alt=""
+            />
+          </div>
+          <div>
+            Victor is a very hard-working Mathematics teacher who uses real life
+            scenarios to explain the ins and outs of the subject.
+          </div>
+        </div>
+        <div class="card">
+          <div class="info">
+            <h2>
+              Adesuwa Blessing<br />
+              <span>33 years Old </span><br />
+              Oyo State
+            </h2>
+            <br />
+            <img
+              src="colorful-abstract-digital-art-uhdpaper.com-8K-4.304.jpg"
+              alt=""
+            />
+          </div>
+          <div>
+            Blessing is a very effective Biology and Chemistry teacher who uses
+            real life scenarios to explain the ins and outs of the subject.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class=""></div>
+  </body>
+  <footer class="sticky-lg-bottom">
+    <h1>Contact Us</h1>
+    <div class="container">
+      <div style="text-align: center">
+        <h3 style="margin-left: 20px">Mail and Site</h3>
+        <a href="mailto:ask@sae.com"
+          ><span title="For making inquiries on admission, bills etc."
+            >ask@sae.com</span
+          ><br
+        /></a>
+        <a href="mailto:info@sae.com"
+          ><span title="For checking info on the school">info@sae.com</span><br
+        /></a>
+        <a href="https://www.sae.com"
+          ><span title="Website"><b>www.</b> sae.com</span></a
+        >
+      </div>
+      <div>
+        <h3>Social Media</h3>
+        <a href="www.youtube.com"
+          ><span title="Youtube">Springdale Academy</span></a
+        ><br />
+        <a href="https://www.twitter.com"
+          ><span title="Twitter">Springdale Int'l Academy</span></a
+        ><br />
+        <a href="https://www.x.com"><span title="X">Springdale Academy</span></a
+        ><br />
+        <a href="https://www.instagram.com"
+          ><span title="Instagram">S. A. E.</span></a
+        ><br />
+      </div>
+      <div>
+        <h3>Address</h3>
+        <span>3rd Agbero Street,</span><br />
+        <span>Heawoo Agbero Road,</span><br />
+        <span>Ikorodu,</span><br />
+        <span>Lagos.</span>
+      </div>
+    </div>
+  </footer>
+</html>
