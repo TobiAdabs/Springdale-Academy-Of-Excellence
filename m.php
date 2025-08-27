@@ -74,9 +74,13 @@ $users = json_decode(file_get_contents($userFile), true);
         <?php endforeach; ?>
         <?php
         if (isset($_POST['btn']) && isset($_POST['score'])) {
-            foreach ($_POST['score'] as $value) {
-                $conn->query("UPDATE `" . strtolower(str_replace(" ", "-", $name)) . "` SET `Scores` = $value WHERE `Subjects` = '" . $_POST['subject'] . "'");
-            };
+            foreach ($_POST['score'] as $index => $value) {
+                $subject = $columnData[$index];
+                $safeTable = mysqli_real_escape_string($conn, strtolower(str_replace(" ", "-", $user['Name'])));
+                $safeSubject = mysqli_real_escape_string($conn, $subject);
+                $safeValue = intval($value);
+                $conn->query("UPDATE `$safeTable` SET `Scores` = $safeValue WHERE `Subjects` = '$safeSubject'");
+            }
         }
         ?>
         <input type="submit" name="btn" value="Submit">

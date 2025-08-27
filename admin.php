@@ -33,6 +33,7 @@ require "WP0r.php";
         }
 
         input[type=text],
+        input[type=password],
         button,
         select {
             padding: 10px;
@@ -76,7 +77,7 @@ require "WP0r.php";
         <?php if (isset($message)) echo "<p class='msg'>$message</p>"; ?>
         <form method="post" enctype="multipart/form-data">
             <input type="text" name="username" placeholder="Enter new username" required>
-            <input type="text" name="password" placeholder="Enter password" required>
+            <input type="password" name="password" placeholder="Enter password" required>
             <select name="class">
                 <option value="<?php echo "SS1"; ?>"><?php echo "SS1"; ?></option>
                 <option value="<?php echo "SS2"; ?>"><?php echo "SS2"; ?></option>
@@ -158,6 +159,7 @@ require "WP0r.php";
                 <br>
                 <br>
                 <button type="submit" name="add_user">Add User</button>
+                <a href="m.php"><button>Subject Editor</button></a>
             </form>
             <div class="users-list">
                 <h3>Current Users:</h3>

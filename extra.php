@@ -119,6 +119,7 @@ if (isset($_POST['remove_user'])) {
     });
     file_put_contents($usersFile, json_encode($users, JSON_PRETTY_PRINT));
     $message = "User removed!";
+    $conn->query("DROP TABLE `student subjects` . `$removeUser`;");
 }
 
 // Change password

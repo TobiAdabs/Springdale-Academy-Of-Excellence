@@ -1,10 +1,27 @@
 <?php
 require "WP0r.php";
-require "ss.php";
 session_start();
 $user = $_SESSION['name'] ?? null;
 $users1 = __DIR__ . '/userFile.json';
 $users = json_decode(file_get_contents($users1), true);
+
+function calcGrade($num){
+    if ($num < 50) {
+        echo "[F] - Failed";
+    } elseif ($num >= 50 && $num <= 59) {
+        echo "[E] - Borderline";
+    } elseif ($num >= 60 && $num <= 69) {
+        echo "[D] - Pass";
+    } elseif ($num >= 70 && $num <= 79) {
+        echo "[C] - Fair";
+    } elseif ($num >= 80 && $num <= 89) {
+        echo "[B] - Good";
+    } elseif ($num >= 90 && $num <= 96) {
+        echo "[A] - Excellent";
+    } elseif ($num >= 97 && $num <= 100) {
+        echo "[A+] - Exceptional";
+    }
+}
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -174,9 +191,6 @@ $users = json_decode(file_get_contents($users1), true);
     <div class="container">
         <div class="sideBar">
             <div>
-                <img src="uploads/icon.png" alt="">
-            </div>
-            <div>
                 <?php
                 if (isset($_SESSION['name'])) {
                     foreach ($users as $user) {
@@ -225,7 +239,7 @@ $users = json_decode(file_get_contents($users1), true);
                     }
                     ?>
                 </div>
-            </div>
+            </div><br><br><br>
             <table>
                 <tr>
                     <th>Subjects</th>
@@ -264,7 +278,7 @@ $users = json_decode(file_get_contents($users1), true);
                             foreach ($users as $user) {
                                 if ($user['Name'] === $_SESSION['name']) {
                                     $sqll = "SELECT `Scores` FROM  `" . $user['Name'] . "`;";
-                                    $result = $conn2->query($sqll);
+                                    $result = $conn->query($sqll);
                                     $columnData2 = array();
 
                                     if ($result->num_rows > 0) {
@@ -277,18 +291,13 @@ $users = json_decode(file_get_contents($users1), true);
 
                                     foreach ($columnData2 as $data) {
                                         echo $data . "<br>";
-                                    };
-                                }
-                            }
-                        }
-                        ?>
-                    </td>
-                    <td>
-                        <?php
-                        foreach ($columnData2 as $key) {
-                            function calcGrade($num) {
-                                if ($num < 50) {
-                                    echo "[F] - Failing";
+                                    }
+                                    // Output remarks with line breaks
+                                    echo "</td><td>";
+                                    foreach ($columnData2 as $key) {
+                                        calcGrade($key);
+                                        echo "<br>";
+                                    }
                                 }
                             }
                         }
@@ -299,5 +308,4 @@ $users = json_decode(file_get_contents($users1), true);
         </div>
     </div>
 </body>
-
 </html>
