@@ -6,6 +6,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Springdale Academy Of Excellence</title>
   <style>
+    html,
+    body {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+
     @font-face {
       font-family: "Poppins Regular";
       font-style: normal;
@@ -31,7 +37,6 @@
       border: none;
       padding: 10px;
       width: 100px;
-      margin-top: 30px;
       border-radius: 10px;
     }
 
@@ -43,20 +48,19 @@
       display: none;
     }
 
-    header nav div:first-child {
-      margin-top: 10px;
-    }
-
     .saep {
       background-image: linear-gradient(to left,
           #87e3f5,
           #11d1e6,
-          #303fe1,
-          #8300ee);
-      padding: 30px;
+          #2431c4ff,
+          #4b0386ff);
       text-align: center;
-      padding-top: 110px;
-      padding-bottom: 100px;
+      justify-content: center;
+      justify-self: center;
+      width: 100%;
+      padding: 80px;
+      min-height: 50vh;
+      box-sizing: border-box;
     }
 
     .saep br {
@@ -89,6 +93,7 @@
       display: flex;
       justify-content: center;
       margin-top: 20px;
+      justify-self: center;
     }
 
     .info {
@@ -115,7 +120,7 @@
       gap: 20px;
     }
 
-    @media (max-width: 484px) {
+    @media (max-width: 500px) {
       .saep br {
         display: block;
       }
@@ -130,6 +135,16 @@
 
       .card-container .card div img {
         display: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .card-container .card div h2 {
+        text-align: center;
+      }
+
+      .card-container .card {
+        justify-content: center;
       }
     }
 
@@ -146,9 +161,42 @@
       text-align: center;
     }
 
+    @media (max-width:550px) {
+      .card {
+        width: 250px;
+      }
+
+      .card div:last-child {
+        display: none;
+      }
+    }
+
     a {
       text-decoration: none;
       color: white;
+    }
+
+    .contain {
+      padding: 40px;
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      justify-self: center;
+    }
+
+    .contain div {
+      background-color: #303fe1;
+      padding: 20px;
+      text-align: center;
+      text-wrap: wrap;
+      width: 350px;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 1151px) {
+      .contain {
+        flex-direction: column-reverse;
+      }
     }
   </style>
 </head>
@@ -165,7 +213,6 @@
     </div>
   </nav>
 </header>
-
 <body>
   <div class="saep">
     <h2>Welcome To Springdale <span>Academy</span></h2>
@@ -187,7 +234,7 @@
             Benue State
           </h2>
           <br />
-          <img src="colorful-abstract-digital-art-uhdpaper.com-8K-4.304.jpg" alt="" />
+          <img src="uploads/abstract-background-opera-digital-art-4k-wallpaper-uhdpaper.com-422@0@f.jpg" alt="" />
         </div>
         <div>
           Chioma is a very effective french and english teacher who uses real
@@ -202,7 +249,7 @@
             Nassarawa State
           </h2>
           <br />
-          <img src="colorful-abstract-digital-art-uhdpaper.com-8K-4.304.jpg" alt="" />
+          <img src="uploads/blue-red-smoke-abstract-4k-53.jpg" alt="" />
         </div>
         <div>
           Veronica is a very effective French and english teacher who uses
@@ -219,7 +266,7 @@
             Edo State
           </h2>
           <br />
-          <img src="colorful-abstract-digital-art-uhdpaper.com-8K-4.304.jpg" alt="" />
+          <img src="uploads/colorful-abstract-digital-art-uhdpaper.com-8K-4.304.jpg" alt="" />
         </div>
         <div>
           Victor is a very hard-working Mathematics teacher who uses real life
@@ -233,19 +280,35 @@
             <span>33 years Old </span><br />
             Oyo State
           </h2>
-          <br />
-          <img src="colorful-abstract-digital-art-uhdpaper.com-8K-4.304.jpg" alt="" />
+          <img src="uploads/Yosemite.png"/> 
         </div>
         <div>
           Blessing is a very effective Biology and Chemistry teacher who uses
-          real life scenarios to explain the ins and outs of the subject.
+          real life scenarios to explain the in's and out's of the subject.
         </div>
       </div>
     </div>
   </div>
-  <div class=""></div>
+  <section class="ocv">
+    <h2>Our Core Values ⟪I. E. T⟫</h2>
+    <div class="contain">
+      <div>
+        <h3>Integrity</h3>
+        <p>Our foremost value is to serve as a medium of molding children to become great leaders while teaching them
+          good morals</p>
+      </div>
+      <div>
+        <h3>Excellence</h3>
+        <p>We strive for excellence in all we do, ensuring that our students receive the highest quality education.</p>
+      </div>
+      <div>
+        <h3>Teamwork</h3>
+        <p>We believe in the power of collaboration and teamwork, fostering a spirit of unity among our students.</p>
+      </div>
+    </div>
+  </section>
 </body>
-<footer class="sticky-lg-bottom">
+<footer>
   <h1>Contact Us</h1>
   <div class="container">
     <div style="text-align: center">

@@ -10,7 +10,7 @@ $compulsoryGeneral = ["Mathematics", "English", "Data Processing", "Civic Educat
 $opt1 = ["Mathematics", "English", "Data Processing", "Civic Education", "Further Mathematics", "Economics", "Technical Drawing"];
 $opt2 = ["Mathematics", "English", "Data Processing", "Civic Education", "Further Mathematics", "Economics", "Geography"];
 $opt3 = array_merge($compulsoryGeneral, $optional);
-
+$id = 0;
 $opt = $_POST['opt'];
 $class = $_POST['class'];
 $department = $_POST['dep'];
@@ -34,7 +34,8 @@ if (isset($_POST['add_user'])) {
     };
 
     if ($newUser !== "" && $newPass !== "" && !$exists) {
-        $users[] = ["Name" => $userreplace, "Password" => $newPass, "Department" => $department, "Class" => $class];
+        $id++;
+        $users[] = ["id" => $id, "Name" => $userreplace, "Password" => $newPass, "Department" => $department, "Class" => $class];
         $stmt = $conn->prepare("CREATE TABLE `student subjects` . `" . $userreplace . "` ( `Subjects` VARCHAR(234) NOT NULL, `Scores` INT(3) NOT NULL) ENGINE = InnoDB;");
         $stmt->execute();
         file_put_contents($usersFile, json_encode($users, JSON_PRETTY_PRINT));

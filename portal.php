@@ -50,7 +50,7 @@ $users = json_decode(file_get_contents($users1), true);
             flex-direction: column;
             background-color: #768e907d;
             width: 150px;
-            padding: 30px;
+            padding: 23px;
             padding-bottom: auto;
             justify-content: center;
             border-top-right-radius: 10px;
@@ -151,9 +151,11 @@ $users = json_decode(file_get_contents($users1), true);
         table,
         table thead th,
         table tr td {
+            margin: 19px;
             border: 1px solid black;
             border-collapse: collapse;
-            padding: 10px;
+            padding: 20px;
+            border-radius: 10px;
         }
     </style>
 </head>
@@ -168,10 +170,12 @@ $users = json_decode(file_get_contents($users1), true);
         </div>
     </nav>
 </header>
-
 <body>
     <div class="container">
         <div class="sideBar">
+            <div>
+                <img src="uploads/icon.png" alt="">
+            </div>
             <div>
                 <?php
                 if (isset($_SESSION['name'])) {
